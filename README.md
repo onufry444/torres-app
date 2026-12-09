@@ -1,5 +1,5 @@
-# Torres Szachy
+# Torres Chess
 
-Aplikacja szachowa działająca w przeglądarce. Otwórz plik `torres-app.html`. Można grać z Torresem albo oglądać pojedynki silników, razem z podglądem tego, jak Torres myśli.
+A chess app that runs in the browser. Open the `torres-app.html` file. You can play against Torres or watch engine-vs-engine matches, together with a view of how Torres thinks.
 
-Zawiera Stockfish.js (c) Chess.com na licencji GPLv3 (https://github.com/nmrugg/stockfish.js), więc całe repozytorium musi być na licencji GPLv3. Dodaj plik LICENSE z szablonu GPL-3.0.
+Includes Stockfish.js (c) Chess.com under GPLv3 (https://github.com/nmrugg/stockfish.js), so the whole repository must be under GPLv3. Add a LICENSE file from the GPL-3.0 template.
